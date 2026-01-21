@@ -19,7 +19,7 @@ cp -r ./logger /usr/local/include/
 ```cpp
 #include <logger/logger.h>
 
-int main() {
+void main() {
     // Enable debug logging
     isDebugModeEnabled = true;
 
